@@ -9,6 +9,10 @@ Bridge your favorite AI coding tools into DeepSeek Harness -- zero migration, fu
 - dsh-plugin-opencode-bridge -- OpenCode (Skills + Config)
 - dsh-plugin-pi-bridge -- Pi Agent (Skills)
 
+## Utility Plugins
+
+- dsh-plugin-vision-toolkit -- Vision toolkit for text-only agents (glance/ground/detect/crop)
+
 ## Quick Install
 
 ```sh
