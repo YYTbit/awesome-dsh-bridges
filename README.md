@@ -12,6 +12,7 @@ Bridge your favorite AI coding tools into DeepSeek Harness -- zero migration, fu
 ## Utility Plugins
 
 - dsh-plugin-vision-toolkit -- Vision toolkit for text-only agents (glance/ground/detect/crop)
+- dsh-plugin-meta-memory -- Structured long-term memory system (unit-based brief/full pairs)
 
 ## Quick Install
 
