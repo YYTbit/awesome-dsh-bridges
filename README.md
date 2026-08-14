@@ -2,6 +2,12 @@
 
 Bridge your favorite AI coding tools into DeepSeek Harness -- zero migration, full compatibility.
 
+## Outbound Bridges (DSH as the guest)
+
+Not "tool X into DSH" — the other direction: harnesses that consume DSH itself as a sub-agent / worker.
+
+- [codewhale-dsh](https://github.com/zhiyuchen1101/codewhale-dsh) -- Run DSH as a sub-agent inside codewhale (MCP bridge + board + headless/ACP)
+
 ## Bridge Plugins
 
 - dsh-plugin-claude-bridge -- Claude Code (Memory + Skills + Global CLAUDE.md)
