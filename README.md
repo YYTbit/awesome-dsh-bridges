@@ -4,6 +4,7 @@ Bridge your favorite AI coding tools into DeepSeek Harness -- zero migration, fu
 
 ## Bridge Plugins
 
+- dsh-on-imessage -- Chat with local DeepSeek Harness agents from iPhone iMessage (workspaces, sessions, new chats; sender whitelist; bilingual)
 - dsh-plugin-claude-bridge -- Claude Code (Memory + Skills + Global CLAUDE.md)
 - dsh-plugin-codex-bridge -- OpenAI Codex (Skills + Instructions + Config)
 - dsh-plugin-opencode-bridge -- OpenCode (Skills + Config)
@@ -17,6 +18,7 @@ Bridge your favorite AI coding tools into DeepSeek Harness -- zero migration, fu
 ## Quick Install
 
 ```sh
+dsh plugin --profile your-profile add github:yuunnn/dsh-on-imessage
 dsh plugin --profile your-profile add dsh-plugin-claude-bridge
 dsh plugin --profile your-profile add dsh-plugin-codex-bridge
 dsh plugin --profile your-profile add dsh-plugin-opencode-bridge
